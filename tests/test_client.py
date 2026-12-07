@@ -7,7 +7,7 @@ from zemail.exceptions import AuthenticationError, RateLimitError, ValidationErr
 def test_client_initialization(api_key):
     client = ZemailClient(api_key=api_key)
     assert client.api_key == api_key
-    assert client.base_url == "https://zemail.me/api"
+    assert client.base_url == "https://app.zemail.me/api"
     assert client.http_client.headers["Authorization"] == f"Bearer {api_key}"
     assert client.http_client.headers["Zemail-Version"] == "2026-04-23"
     assert client.http_client.headers["User-Agent"] == "zemail-python-sdk/1.3.0"

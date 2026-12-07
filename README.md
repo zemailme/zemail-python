@@ -43,7 +43,7 @@ from zemail import ZemailClient
 client = ZemailClient(api_key="zm_live_your_api_key_here")
 ```
 
-You can optionally specify an API version, timeout, custom headers, or use it as a context manager:
+You can optionally specify a custom `base_url` (defaults to `https://app.zemail.me/api`), API version, timeout, custom headers, or use it as a context manager:
 
 ```python
 from zemail import ZemailClient

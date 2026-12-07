@@ -11,7 +11,7 @@ def api_key():
 
 @pytest.fixture
 def base_url():
-    return "https://zemail.me/api"
+    return "https://app.zemail.me/api"
 
 
 @pytest.fixture
@@ -22,5 +22,5 @@ def client(api_key, base_url):
 
 @pytest.fixture
 def mock_api():
-    with respx.mock(base_url="https://zemail.me/api") as respx_mock:
+    with respx.mock(base_url="https://app.zemail.me/api") as respx_mock:
         yield respx_mock

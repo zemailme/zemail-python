@@ -21,7 +21,7 @@ class ZemailClient:
     def __init__(
         self,
         api_key: str,
-        base_url: str = "https://zemail.me/api",
+        base_url: str = "https://app.zemail.me/api",
         version: Optional[str] = "2026-04-23",
         timeout: float = 30.0,
         headers: Optional[Dict[str, str]] = None,
